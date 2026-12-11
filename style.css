@@ -479,45 +479,6 @@ body::before {
 }
 
 /* =========================================
-   QR SECTION
-========================================= */
-
-.qr-section {
-    padding: 90px 20px 110px;
-    text-align: center;
-}
-
-.qr-section p {
-    color: #a8798c;
-    margin-bottom: 30px;
-}
-
-.qr-container {
-    width: 280px;
-    max-width: 90%;
-    margin: auto;
-    padding: 25px;
-    background: white;
-    border-radius: 28px;
-    box-shadow: 0 15px 45px rgba(195, 117, 148, .18);
-    border: 1px solid #fce1ea;
-}
-
-.qr-container img {
-    width: 100%;
-    aspect-ratio: 1;
-    object-fit: contain;
-    border-radius: 12px;
-}
-
-.qr-container p {
-    margin-top: 18px;
-    margin-bottom: 0;
-    color: #c36d8c;
-    font-weight: 600;
-}
-
-/* =========================================
    FOOTER
 ========================================= */
 
